@@ -1,0 +1,11 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: ReportUniqueID
+  Id: g=c499c37d648c5c4355bc58c5005cc29d
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: LastReportPath
+  Id: g=b983a8cf9db199cf9895b896425948ea
+  Type: BaseDataVariableType
+  DataType: String
